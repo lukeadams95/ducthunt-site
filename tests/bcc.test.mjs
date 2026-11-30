@@ -1,4 +1,4 @@
-/** Agency BCC rides on the single Resend call; nothing about it reaches the browser. */
+/** Recipients stay on the single Resend call; nothing about them reaches the browser. */
 import assert from 'node:assert/strict';
 import { afterEach, test } from 'node:test';
 import { onRequestPost } from '../functions/send-lead-notification.ts';
@@ -23,16 +23,17 @@ function stub(status, body) {
 }
 afterEach(() => delete globalThis.fetch);
 
-test('one Resend call: To is Derek only, agency in bcc, sender and subject unchanged', async () => {
+test('one Resend call: To is Derek only, no bcc or cc, sender and subject unchanged', async () => {
   const calls = stub(200, { id: 'stub' });
   const res = await onRequestPost({ request: req(), env: ENV });
   assert.equal(res.status, 200);
   assert.equal(calls.length, 1);
   assert.deepEqual(calls[0].to, ['ducthuntllc@gmail.com']);
-  assert.deepEqual(calls[0].bcc, ['luke@blueheronmarketing.com']);
+  assert.equal(calls[0].bcc, undefined);
   assert.equal(calls[0].cc, undefined);
   assert.equal(calls[0].from, 'Duct Hunt <leads@newleadrelay.com>');
   assert.equal(calls[0].subject, 'New Lead - Test User');
+  assert.doesNotMatch(JSON.stringify(calls[0]), /blueheron|luke@/i);
   assert.doesNotMatch(await res.text(), /blueheron|gmail/i);
 });
 

@@ -1,3 +1,4 @@
+import { backupLead } from './leadBackup.ts';
 /**
  * Shared quote submission. Every form on the site posts through here.
  *
@@ -86,6 +87,7 @@ export async function sendQuote(data: QuotePayload, source: string, endpoint = q
   const token = data[TOKEN_FIELD];
   delete data[TOKEN_FIELD];
   const payload = { ...data, source, page: location.pathname };
+  backupLead(source, payload);
 
   try {
     window.dataLayer = window.dataLayer || [];

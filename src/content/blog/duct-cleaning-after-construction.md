@@ -89,7 +89,7 @@ Real estate agents refer buyers and sellers to me, too. If you've got a listing 
 
 ## For homeowners finishing a project this winter
 
-A lot of people squeeze in a remodel before the holidays. If that's you, here's the simple version: let the contractors finish, do your final clean, then call me before the family shows up. Most homes take about 2 hours, and I can often come out the next day depending on the schedule.
+A lot of people squeeze in a remodel before the holidays. If that's you, here's the simple version: let the contractors finish, do your final clean, then call me before the family shows up. Most homes take about 2 hours, and I can often come out the next day depending on the schedule. If you're weighing whether it's worth it at all, see [is air duct cleaning worth it](/blog/is-air-duct-cleaning-worth-it/).
 
 ## Duct cleaning after construction FAQs
 

@@ -117,4 +117,4 @@ No. The work area is cleaned up before I leave.
 
 ## Get your new house started right
 
-If you just bought a house in the Kansas City area, give me a call at (816) 655-8105 or [request a free quote](/quote/). You can read more about [air duct cleaning](/services/air-duct-cleaning/) and [dryer vent cleaning](/services/dryer-vent-cleaning/), or check the [FAQ](/faq/) for anything I didn't cover here.
+If you just bought a house in the Kansas City area, give me a call at (816) 655-8105 or [request a free quote](/quote/). Not sure it's needed yet? Read [is air duct cleaning worth it](/blog/is-air-duct-cleaning-worth-it/). You can read more about [air duct cleaning](/services/air-duct-cleaning/) and [dryer vent cleaning](/services/dryer-vent-cleaning/), or check the [FAQ](/faq/) for anything I didn't cover here.

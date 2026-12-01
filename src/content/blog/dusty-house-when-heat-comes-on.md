@@ -61,7 +61,7 @@ These are the same signs I list on the [air duct cleaning page](/services/air-du
 
 **Your home is older and the ducts have never been cleaned.** Plenty of houses I work in have never had the ducts touched. Amanda T. told me, "Our home was built in '79 and has NEVER been cleaned!"
 
-If two or three of these fit your house, a cleaning is probably worth it. If only one does and it's mild, you can likely wait. Generally I tell people every 3 to 5 years, and sooner if you've remodeled, have pets or have allergy sufferers in the home.
+If two or three of these fit your house, a cleaning is probably worth it (I walk through the full question in [is air duct cleaning worth it](/blog/is-air-duct-cleaning-worth-it/)). If only one does and it's mild, you can likely wait. Generally I tell people every 3 to 5 years, and sooner if you've remodeled, have pets or have allergy sufferers in the home.
 
 ## What a cleaning actually takes care of
 

@@ -50,7 +50,7 @@ If you're seeing weak airflow from certain vents or uneven temperatures from roo
 
 This is the one people really forget. You bring your own washer and dryer, hook it up, and start doing laundry. Nobody checks the vent line behind the wall.
 
-Lint builds up in a dryer vent over time. When it's clogged, the dryer runs longer and hotter, and lint is highly flammable. Regular cleaning is one of the simplest ways to reduce fire risk. If you don't know when the last owner had it cleaned, it's worth doing before you start running loads every day.
+Lint builds up in a dryer vent over time. When it's clogged, the dryer runs longer and hotter, and lint is highly flammable. Regular cleaning is one of the simplest ways to reduce fire risk. If you don't know when the last owner had it cleaned, it's worth doing before you start running loads every day. Here are the [signs a dryer vent is clogged](/blog/signs-clogged-dryer-vent-winter/) if you want to check what you inherited.
 
 A dryer vent cleaning covers the full vent line from the dryer to the outside, the transition duct behind the dryer, and the lint at the exterior opening. I check the airflow when I'm done, and you get before and after photos. It's a flat fee, and it usually takes under an hour.
 

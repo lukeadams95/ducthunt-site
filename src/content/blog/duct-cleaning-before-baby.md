@@ -25,7 +25,7 @@ I work across the Kansas City metro on both sides of the state line, including p
 
 I'm also going to tell you if the job isn't worth doing yet. If you just had the ducts cleaned, or if you're in the middle of a remodel and the dust isn't done, we should wait. I'd rather come out when the work will actually take, instead of cleaning a system that's about to get dirty again. That's part of getting the house ready too: pick a window after the construction is finished, and before the due date, not during the drywall.
 
-The dryer vent is the same kind of decision. If you already know it's been a long time, or the dryer is taking longer than it should, that's a good reason to add it to the visit. If you just had it cleaned, we can skip it and just do the ducts. Call me and we'll figure out the window that actually makes sense for your house and your due date.
+The dryer vent is the same kind of decision. If you already know it's been a long time, or the dryer is taking longer than it should, that's a good reason to add it to the visit. The [signs of a clogged dryer vent](/blog/signs-clogged-dryer-vent-winter/) are worth a look first. If you just had it cleaned, we can skip it and just do the ducts. Call me and we'll figure out the window that actually makes sense for your house and your due date.
 
 ![Before and after photos of a return duct, first covered in dust, then cleaned](./images/duct-before-after-grid-2.webp)
 

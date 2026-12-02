@@ -52,7 +52,7 @@ A lot of people figure the lint trap handles everything. Here's the difference:
 
 ## Why it's worth taking seriously
 
-Slow drying is annoying, but it's not the main reason I tell people to keep up with their vent. Lint is highly flammable. A clogged vent traps heat and makes the dryer work harder every load. A clogged dryer vent is a common cause of house fires. Regular cleaning is one of the simplest ways to reduce that risk.
+Slow drying is annoying, but it's not the main reason I tell people to keep up with their vent. Lint is highly flammable. A clogged vent traps heat and makes the dryer work harder every load. A clogged dryer vent is a common cause of house fires. Regular cleaning is one of the simplest ways to reduce that risk. I also wrote up which [signs of a clogged dryer vent](/blog/signs-clogged-dryer-vent-winter/) mean stop the dryer and which mean book a cleaning soon.
 
 So if your dryer's been taking two cycles for a while, treat it as a sign, not just an inconvenience.
 

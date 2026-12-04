@@ -94,3 +94,5 @@ No. The price you're quoted is the price you pay.
 Yes, and a lot of customers do both at once. Mention it when you call.
 
 [Get a Free Quote](/quote/), or call (816) 655-8105.
+
+Not sure whether a new filter is enough? Read [furnace filter changes vs duct cleaning](/blog/furnace-filter-vs-duct-cleaning/) for what each one does.

@@ -122,3 +122,5 @@ Many customers notice less dust and fresher-smelling air. Either way, you'll get
 
 **Can you clean my dryer vent at the same visit?**
 Yes, and a lot of customers do both at once. See [dryer vent cleaning](/services/dryer-vent-cleaning/) for what that covers.
+
+Not sure whether a new filter is enough? Read [furnace filter changes vs duct cleaning](/blog/furnace-filter-vs-duct-cleaning/) for what each one does.

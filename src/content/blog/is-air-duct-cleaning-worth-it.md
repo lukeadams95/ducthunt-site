@@ -82,7 +82,7 @@ No. It's worth it when the system needs it: after a remodel, when you don't know
 Generally every 3 to 5 years. Sooner if you've remodeled, have pets, or have allergy sufferers in the home.
 
 **Should I clean the ducts before holiday guests come?**
-Only if the house has a reason beyond the holidays. If it does, getting it done before company arrives makes sense. If the only reason is the date on the calendar, I'll tell you that.
+Only if the house has a reason beyond the holidays. If it does, getting it done before company arrives makes sense. If the only reason is the date on the calendar, I'll tell you that. For a simple plan that covers dust and the dryer vent, see the [holiday hosting checklist](/blog/holiday-hosting-dust-dryer-vent-checklist/).
 
 **How long does it take?**
 Most homes take about 2 hours, depending on size and number of vents.

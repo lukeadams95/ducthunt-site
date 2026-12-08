@@ -14,7 +14,7 @@ imageAlt: "Derek blowing a pile of gray lint out of an exterior dryer vent hood 
 - Winter makes a tight vent show up faster: heavier loads, more of them, and an outside hood that can get blocked by snow or leaves.
 - A dryer vent cleaning is a flat fee and usually takes under an hour.
 
-Most dryer vents don't clog overnight. They tighten up slowly, a little lint at a time, and the dryer quietly works harder to make up for it. Then the holidays hit. Guest sheets, towels, comforters, kids home from school, coats that got rained on, and suddenly the dryer is running all day and the problem is hard to ignore.
+Most dryer vents don't clog overnight. They tighten up slowly, a little lint at a time, and the dryer quietly works harder to make up for it. Then the holidays hit. Guest sheets, towels, comforters, kids home from school, coats that got rained on, and suddenly the dryer is running all day and the problem is hard to ignore. If you're hosting, my [holiday hosting dust and dryer vent checklist](/blog/holiday-hosting-dust-dryer-vent-checklist/) puts the dust and the vent on one list.
 
 I'm Derek Craig. I own Duct Hunt and I do the cleaning myself. If you want the five-minute checks you can do on your own, I covered those in [dryer taking forever? how to tell if the vent is the problem](/blog/dryer-taking-too-long-to-dry/). This post is about reading the signs: which ones mean "stop the dryer," which ones mean "get it on the calendar," and why this time of year brings them out.
 

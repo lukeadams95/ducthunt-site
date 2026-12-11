@@ -50,7 +50,7 @@ A new filter only helps with what's moving through the system from now on, thoug
 
 ## What you get to see
 
-The reason I take before and after photos on every job is simple: you shouldn't have to take my word for it. Duct cleaning happens inside walls and floors where you can't see, which is exactly why some companies get away with doing a quick pass at the vent covers and calling it done.
+The reason I take before and after photos on every job is simple: you shouldn't have to take my word for it (here's [what good duct photos actually show](/blog/air-duct-cleaning-before-and-after-photos/)). Duct cleaning happens inside walls and floors where you can't see, which is exactly why some companies get away with doing a quick pass at the vent covers and calling it done.
 
 On a full cleaning you'll see what the inside of your ducts looked like before I started and what they look like when I'm finished. Most homes take about 2 hours, depending on the size of the house and the number of vents. When I'm done, I clean up the work area and we go through the photos together.
 

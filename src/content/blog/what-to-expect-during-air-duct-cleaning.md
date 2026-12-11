@@ -64,7 +64,7 @@ The dryer vent, if you added it, is the full line: from the dryer, through the t
 
 ## 5. Before and after photos
 
-Every job gets documented. I'll take photos so you can see what was in the ducts and what they look like when I'm done. You are not taking my word for it. You can look at the pictures.
+Every job gets documented. I'll take photos so you can see what was in the ducts and what they look like when I'm done. You are not taking my word for it. You can look at the pictures. Here's a closer look at [what good duct photos actually show](/blog/air-duct-cleaning-before-and-after-photos/).
 
 That's also how I keep the visit honest. If I find something worth talking about, the photo is part of that conversation, not a surprise on a later bill.
 

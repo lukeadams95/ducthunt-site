@@ -77,7 +77,7 @@ If a company's answer is vague, or it sounds like they're only cleaning the vent
 
 You can't see inside your ductwork. Photos are how you know the job got done.
 
-I take before and after photos on every job and walk you through them before I leave. One customer, Andy X., said I "showed me before and after pictures of my vents," and that's how it should go every time.
+I take before and after photos on every job and walk you through them before I leave. One customer, Andy X., said I "showed me before and after pictures of my vents," and that's how it should go every time. For more on [what good duct photos actually show](/blog/air-duct-cleaning-before-and-after-photos/), I wrote a separate post.
 
 ![Before and after photos of a return duct, first covered in dust with a soda can inside, then cleaned](./images/duct-before-after-grid-2.webp)
 

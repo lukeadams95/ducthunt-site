@@ -28,7 +28,7 @@ Here's how one customer put it after I cleaned her house:
 
 > "Our home was built in '79 and has NEVER been cleaned!" Amanda T.
 
-If nobody can tell you when the ducts were last cleaned, it's fair to assume they might never have been.
+If nobody can tell you when the ducts were last cleaned, it's fair to assume they might never have been. For the usual schedule after that, see [how often to clean air ducts](/blog/how-often-clean-air-ducts-kansas-city/).
 
 ## Signs your new house's ducts need cleaning
 

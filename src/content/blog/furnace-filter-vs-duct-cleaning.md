@@ -71,7 +71,7 @@ Change it. Give the house a few weeks. If it improves, you just saved yourself a
 ### Think about the ducts if:
 
 - You changed the filter and the dust is back within a day or two of dusting. Nick A. put it plainly in his review: "Dusting every day was wearing on us."
-- You moved in and have no idea when the ducts were last cleaned. Amanda T.'s house had gone years without it: "Our home was built in '79 and has NEVER been cleaned! So glad all this dirt is gone!"
+- You moved in and have no idea when the ducts were last cleaned (see [how often to clean air ducts](/blog/how-often-clean-air-ducts-kansas-city/)). Amanda T.'s house had gone years without it: "Our home was built in '79 and has NEVER been cleaned! So glad all this dirt is gone!"
 - You did a remodel, drywall or floor sanding since the last cleaning.
 - Some vents are weak, or you notice a musty or stale smell when the system runs.
 - You have pets, or smokers, or someone in the house who is sensitive to dust.

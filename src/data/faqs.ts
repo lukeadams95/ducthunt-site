@@ -44,9 +44,12 @@ export const dryerFaqs: Faq[] = [
   { q: 'What does dryer vent cleaning include?', a: 'The full vent line from the dryer to the exterior, the transition duct behind the dryer, lint removed from the exterior opening, and an airflow check when we finish, with before and after photos.' },
   { q: 'How often should I clean my dryer vent?', a: 'Generally once a year, more often for large families or long vent runs.' },
   { q: 'How long does it take?', a: 'Most dryer vent cleanings are quick, usually under an hour.' },
-  { q: 'Can you clean my air ducts at the same time?', a: 'Yes.', link: { href: '/services/air-duct-cleaning/', label: 'See Air Duct Cleaning' } },
+  { q: 'Can you clean my air ducts at the same time?', a: 'Yes. You can book both for the same visit, and Derek handles the ducts and the dryer vent in one trip.', link: { href: '/services/air-duct-cleaning/', label: 'See Air Duct Cleaning' } },
   { q: 'Do you clean roof-exit dryer vents?', a: 'Call (816) 655-8105 and tell us where your vent exits. We will confirm with you.' },
   { q: 'Why is my dryer taking so long to dry clothes?', a: 'A clogged vent is one of the most common causes.' },
+  { q: 'Is the price really flat?', a: "Yes. You get the price over the phone before we come out, and that's the price you pay. No hidden fees." },
+  { q: 'Who actually does the work?', a: 'Derek Craig, the owner. He answers the phone, gives the quote and cleans the vent himself. No subcontractors.' },
+  { q: "What if something isn't right after the cleaning?", a: "All work is guaranteed. If something isn't right, Derek will make it right." },
 ];
 
 export const areaFaqs: Faq[] = [

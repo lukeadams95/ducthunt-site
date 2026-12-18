@@ -17,7 +17,7 @@ imageAlt: "Duct Hunt air duct cleaning at a Kansas City area home"
 
 ## Why hosting shows you things you didn't notice
 
-When it's just your family, you stop seeing the dust on the baseboards and the vent covers. Then someone's coming to stay, and you see the house the way a guest will. The ceiling fan. The return vent in the hallway. The film on the TV stand you wiped three days ago.
+When it's just your family, you stop seeing the dust on the baseboards and the vent covers. Then someone's coming to stay, and you see the house the way a guest will. The ceiling fan. The return vent in the hallway. The film on the TV stand you wiped three days ago. If the dust keeps showing up on the vents, here's how to tell [return vents and supply vents apart](/blog/return-vents-supply-vents-dust/).
 
 The laundry room is the other surprise. Guests mean sheets, towels, table linens, and a few extra loads a day for a week. If the dryer was already taking two cycles to dry a load of towels, hosting is when that turns into a real problem.
 

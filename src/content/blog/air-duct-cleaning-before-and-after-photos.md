@@ -37,7 +37,7 @@ Here's the part most people don't think about. A single before and after shot of
 A full [air duct cleaning](/services/air-duct-cleaning/) covers the whole system. On my jobs that means:
 
 - **Supply vents and registers.** The vents that blow air into each room.
-- **Return vents and ducts.** The larger grilles that pull air back to the system.
+- **Return vents and ducts.** The larger grilles that pull air back to the system. I explain how [return vents and supply vents](/blog/return-vents-supply-vents-dust/) differ, and why dust shows up on both, in a separate post.
 - **Main trunk lines.** The big ducts that connect everything.
 - **Blower compartment area.** Where the air gets moved through the system.
 

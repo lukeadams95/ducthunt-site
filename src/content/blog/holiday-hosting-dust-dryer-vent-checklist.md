@@ -57,7 +57,7 @@ The dryer vent is the one nobody thinks about until the dryer stops keeping up. 
 - The outside flap doesn't open when the dryer is running
 - It's been more than a year since the last cleaning
 
-If any of those sound familiar, get it on the calendar before the extra loads start. Lint is highly flammable, and a clogged vent traps heat and makes the dryer work harder on every load. More laundry over the holidays means more of that.
+If any of those sound familiar, get it on the calendar before the extra loads start. Lint is highly flammable, and a clogged vent traps heat and makes the dryer work harder on every load. More laundry over the holidays means more of that. For timing, including what to do if you're traveling instead of hosting, see [Clean the Dryer Vent Before You Host (or Travel) for the Holidays](/blog/clean-dryer-vent-before-holidays/).
 
 **What a dryer vent cleaning covers.** On a [dryer vent cleaning](/services/dryer-vent-cleaning/) visit, I clean the full vent line from the dryer to the outside, clear the transition duct behind the dryer, remove lint from the exterior opening, and check airflow at the end. You see the before and after. It's a flat fee, and it usually takes under an hour.
 

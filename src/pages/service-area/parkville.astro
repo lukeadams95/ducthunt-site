@@ -1,0 +1,105 @@
+---
+import Base from '../../layouts/Base.astro';
+import PhotoHero from '../../components/PhotoHero.astro';
+import HeroButtons from '../../components/HeroButtons.astro';
+import type { Faq } from '../../data/faqs';
+
+const title = "Air Duct and Dryer Vent Cleaning in Parkville, MO | Duct Hunt";
+const description = "Air duct and dryer vent cleaning for Parkville, MO homes, from historic downtown to Riss Lake and Parkville Heights. Owner Derek Craig does every job.";
+const faqs: Faq[] = [
+  {
+    "q": "Do you clean ducts in Parkville neighborhoods like Riss Lake and Parkville Heights?",
+    "a": "Yes. We cover Parkville neighborhoods including Riss Lake, The National, Thousand Oaks, Creekside, Parkville Heights, River Hills and downtown. Call with your street if you want to double check."
+  },
+  {
+    "q": "Can you clean an older home near historic downtown Parkville?",
+    "a": "Yes. Derek cleans older homes as well as newer builds, and he shows you before and after photos either way."
+  },
+  {
+    "q": "What ZIP codes does Parkville use?",
+    "a": "Parkville uses ZIP codes 64151 and 64152, and area code 816."
+  }
+];
+const parkville = {
+  '@type': 'City',
+  name: 'Parkville, Missouri',
+  sameAs: ['https://www.wikidata.org/wiki/Q960219', 'https://en.wikipedia.org/wiki/Parkville,_Missouri'],
+  containedInPlace: { '@type': 'AdministrativeArea', name: 'Platte County, Missouri' },
+};
+const locationServices = [['Air duct cleaning', 'duct'], ['Dryer vent cleaning', 'dryer']].map(([serviceType, key]) => ({
+  '@type': 'Service',
+  '@id': `https://www.ducthunt.com/service-area/parkville/#${key}`,
+  serviceType,
+  name: `${serviceType} in Parkville, MO`,
+  provider: { '@id': 'https://www.ducthunt.com/#business' },
+  areaServed: parkville,
+  about: parkville,
+}));
+---
+<Base
+  page="post"
+  title={title}
+  description={description}
+  faqs={faqs}
+  crumbs={[{ name: 'Home', href: '/' }, { name: 'Service Area', href: '/service-area/' }, { name: 'Parkville, MO', href: '/service-area/parkville/' }]}
+  extraSchema={locationServices}
+>
+  <PhotoHero lead="Air Duct and Dryer Vent Cleaning in Parkville, MO" narrow h1Size="clamp(32px, 4.8vw, 60px)">
+    <p class="lead">Parkville is a hilly Platte County city on the Missouri River, known for its historic downtown, antique shops and art galleries. Its homes range from older houses near downtown to large newer neighborhoods. Duct Hunt cleans air ducts and dryer vents across Parkville, and owner Derek Craig does the work himself.</p>
+    <HeroButtons quoteHref="/quote/" />
+  </PhotoHero>
+
+  <section class="sec paper">
+    <article class="wrap-880 art">
+      <div class="prose">
+<h2>Older downtown homes and newer Parkville neighborhoods</h2>
+<p>A post office called Parkville opened in 1841, and the town was platted in 1844. Today Parkville is home to Park University, English Landing Park and the National Golf Club of Kansas City. Large neighborhoods include Riss Lake, The National, Thousand Oaks, Creekside, Parkville Heights, River Hills, Riverchase, The Bluffs, Downtown and Pinecrest.</p>
+<p>That mix matters for duct cleaning. An older house near downtown may have ducts that have never been cleaned, while a newer home can still collect drywall dust after a remodel or construction. Either way, dust in the system gets pushed back into the rooms when the heat or air conditioning runs.</p>
+<h3>Signs it may be time for duct cleaning</h3>
+<ul>
+<li>Dust builds up on surfaces soon after cleaning.</li>
+<li>Dust puffs from vents when the system starts.</li>
+<li>The home was recently remodeled or purchased.</li>
+<li>It has been years since the ducts were cleaned.</li>
+</ul>
+<h2>What Derek cleans in a Parkville home</h2>
+<p>A whole-home cleaning covers supply vents and registers, return vents and return ducts, the main trunk lines and the blower compartment area. The work is performed to NADCA standards, and most homes take about 2 hours. You get before and after photos, and Derek cleans up and shares filter tips before he leaves.</p>
+<p>Light repairs, such as taping, securing or reattaching a loose or disconnected duct, can often be handled during the cleaning. Major repairs are referred out.</p>
+<h2>Dryer vents in Parkville</h2>
+<p>Watch for clothes that take more than one cycle to dry, a dryer or laundry area that gets very hot, or an outside vent flap that does not open well while the dryer runs. Dryer vent cleaning covers the full vent line, the transition duct behind the dryer and the exterior opening, with an airflow check. It usually takes under an hour. Many customers have the ducts and the dryer vent done in one visit.</p>
+<p><a href="/services/dryer-vent-cleaning/">See the full dryer vent cleaning service</a> | <a href="/services/air-duct-cleaning/">See the full air duct cleaning service</a></p>
+<h2>One person from your call to the clean-up</h2>
+<p>Derek answers the phone, gives the quote and does the work, with no subcontractors. Duct Hunt is family-owned and local, not a franchise. You get an upfront price over the phone, usually without an in-home estimate, and the price you're quoted is the price you pay, with no hidden fees. All work is guaranteed: if something isn't right, Derek will make it right. Scheduling is often next-day, and hours are Monday to Friday, 8 AM to 7 PM.</p>
+<h2>Parkville FAQ</h2>
+<h3>Do you clean ducts in Parkville neighborhoods like Riss Lake and Parkville Heights?</h3>
+<p>Yes. We cover Parkville neighborhoods including Riss Lake, The National, Thousand Oaks, Creekside, Parkville Heights, River Hills and downtown. Call with your street if you want to double check.</p>
+<h3>Can you clean an older home near historic downtown Parkville?</h3>
+<p>Yes. Derek cleans older homes as well as newer builds, and he shows you before and after photos either way.</p>
+<h3>What ZIP codes does Parkville use?</h3>
+<p>Parkville uses ZIP codes 64151 and 64152, and area code 816.</p>
+<h2>Nearby areas</h2>
+<p>Parkville is part of our Northland service area. See our <a href="/service-area/gladstone/">Gladstone page</a> and <a href="/service-area/liberty/">Liberty page</a>, or browse the <a href="/service-area/">full Kansas City metro service area</a>. We also clean in Riverside, Platte City and Smithville.</p>
+<h2>More about Parkville</h2>
+<p>Learn more about <a href="https://en.wikipedia.org/wiki/Parkville,_Missouri" target="_blank" rel="noopener">Parkville, Missouri on Wikipedia</a>.</p>
+<h2>Get a quote for your Parkville home</h2>
+<p>Call Derek at (816) 655-8105 or <a href="/quote/">request a free quote online</a>.</p>
+      </div>
+      <HeroButtons quoteHref="/quote/" />
+    </article>
+  </section>
+</Base>
+
+<style>
+  .art { background: var(--white); border: 2px solid var(--line); border-radius: 12px; padding: clamp(20px, 4vw, 56px); }
+  .art :global(.btn--white) { background: var(--blue); color: var(--white); border-color: var(--blue); }
+  .art :global(.btn--white:hover) { background: var(--blue-deep); border-color: var(--blue-deep); }
+  .art :global(.btn--ghost-light) { color: var(--blue-deep); border-color: var(--blue-deep); }
+  .art :global(.btn--ghost-light:hover) { background: var(--blue-deep); color: var(--white); }
+  .prose { font-size: 19px; line-height: 1.65; }
+  .prose :global(h2) { margin: 1.6em 0 0.5em; font-weight: 900; font-size: clamp(26px, 3vw, 34px); line-height: 1.1; letter-spacing: -0.02em; }
+  .prose :global(h3) { margin: 1.4em 0 0.4em; font-weight: 800; font-size: 23px; line-height: 1.2; }
+  .prose :global(p), .prose :global(ul), .prose :global(ol) { margin: 0 0 1em; }
+  .prose :global(li) { margin: 0.3em 0; }
+  .prose :global(a) { color: var(--blue-deep); font-weight: 700; }
+  .prose :global(> :first-child) { margin-top: 0; }
+</style>

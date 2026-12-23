@@ -1,0 +1,108 @@
+---
+import Base from '../../layouts/Base.astro';
+import PhotoHero from '../../components/PhotoHero.astro';
+import HeroButtons from '../../components/HeroButtons.astro';
+import type { Faq } from '../../data/faqs';
+
+const title = "Air Duct and Dryer Vent Cleaning in Gladstone, MO | Duct Hunt";
+const description = "Air duct and dryer vent cleaning for Gladstone, MO homes. Owner Derek Craig quotes by phone, does the work himself and shows before and after photos.";
+const faqs: Faq[] = [
+  {
+    "q": "Do you clean air ducts in Gladstone neighborhoods along North Oak Trafficway?",
+    "a": "Yes. We cover all of Gladstone, including the subdivisions along North Oak Trafficway and the streets between NE 55th and NE 77th. Call with your street if you want to double check."
+  },
+  {
+    "q": "Is Gladstone close enough to North Kansas City for next-day service?",
+    "a": "Yes. Gladstone is just north of North Kansas City, where Duct Hunt is based, and next-day appointments are often open. Call (816) 655-8105 and we'll check the calendar."
+  },
+  {
+    "q": "Which ZIP codes in Gladstone do you serve?",
+    "a": "Gladstone uses ZIP codes 64118 and 64119."
+  }
+];
+const gladstone = {
+  '@type': 'City',
+  name: 'Gladstone, Missouri',
+  sameAs: ['https://www.wikidata.org/wiki/Q968179', 'https://en.wikipedia.org/wiki/Gladstone,_Missouri'],
+  containedInPlace: { '@type': 'AdministrativeArea', name: 'Clay County, Missouri' },
+};
+const locationServices = [['Air duct cleaning', 'duct'], ['Dryer vent cleaning', 'dryer']].map(([serviceType, key]) => ({
+  '@type': 'Service',
+  '@id': `https://www.ducthunt.com/service-area/gladstone/#${key}`,
+  serviceType,
+  name: `${serviceType} in Gladstone, MO`,
+  provider: { '@id': 'https://www.ducthunt.com/#business' },
+  areaServed: gladstone,
+  about: gladstone,
+}));
+---
+<Base
+  page="post"
+  title={title}
+  description={description}
+  faqs={faqs}
+  crumbs={[{ name: 'Home', href: '/' }, { name: 'Service Area', href: '/service-area/' }, { name: 'Gladstone, MO', href: '/service-area/gladstone/' }]}
+  extraSchema={locationServices}
+>
+  <PhotoHero lead="Air Duct and Dryer Vent Cleaning in Gladstone, MO" narrow h1Size="clamp(32px, 4.8vw, 60px)">
+    <p class="lead">Gladstone became a city in November 1952, and it is a Clay County suburb just north of Kansas City. Duct Hunt cleans air ducts and dryer vents for Gladstone homeowners, and the owner, Derek Craig, does every job himself.</p>
+    <HeroButtons quoteHref="/quote/" />
+  </PhotoHero>
+
+  <section class="sec paper">
+    <article class="wrap-880 art">
+      <div class="prose">
+<h2>Start with the room where dust shows up</h2>
+<p>Homeowners usually notice the problem before they think about the ductwork. Furniture needs wiping again a day or two after cleaning, or a gray line builds up around a supply register. Those are good reasons to look inside the system.</p>
+<p>Derek starts by walking the house with you and looking at the vents. Then he works through the supply side, the returns, the trunk lines and the blower compartment area, and photographs what he finds before and after. A typical home takes about 2 hours. The cleaning is performed to NADCA standards.</p>
+<h3>Rooms to mention when you call</h3>
+<ul>
+<li>Bedrooms that feel stuffy when the system has been running.</li>
+<li>A finished basement that feels dustier than the rest of the house.</li>
+<li>Any room where the register cover keeps collecting a dark ring.</li>
+<li>Areas redone in a recent remodel, where drywall dust can end up in the ducts.</li>
+</ul>
+<p>Small problems Derek spots along the way, like a loose section or a disconnected run, can often be taped, secured or reattached while he is there. Anything bigger is referred to another company.</p>
+<h2>Is the dryer the slow one?</h2>
+<p>A dryer vent gets clogged with lint a little at a time, so the change is easy to miss. If the dryer feels hotter than it used to, or the outside vent hood barely opens, have the line checked.</p>
+<p>For a Gladstone dryer vent, Derek cleans the full run from the back of the dryer to the outside wall, including the transition duct and the exterior opening, checks airflow and photographs the result. Plan on under an hour. Roof exits are a special case, so mention one when you call and we'll confirm it before booking.</p>
+<p><a href="/services/dryer-vent-cleaning/">See the full dryer vent cleaning service</a> | <a href="/services/air-duct-cleaning/">See the full air duct cleaning service</a></p>
+<h2>Where Gladstone sits in the Northland</h2>
+<p>Gladstone is a Clay County suburb of Kansas City, about 10 to 20 minutes from downtown Kansas City, and 27,063 people lived there at the 2020 census. The city limits form a rough rectangle, generally from NE 55th to NE 77th south to north and from N. Jackson Ave. to N. Broadway east to west.</p>
+<p>Routes 1 and 283 connect Gladstone with North Kansas City and Kansas City, and U.S. Route 169 passes less than 1.5 miles from the western border. North Oak Trafficway carries much of the area's shopping. Gladstone preserves a remnant of its original forest at Maple Woods Natural Area, a National Natural Landmark, and the Atkins-Johnson Farmhouse is on the National Register of Historic Places. The city uses area code 816 and ZIP codes 64118 and 64119.</p>
+<h2>Pricing and the person who shows up</h2>
+<p>No prices are posted, because air duct cleaning is priced by the number of vents and the size of the home. Derek gives the upfront price over the phone, usually without coming out first, and that quoted price is what you pay. Dryer vent cleaning is a flat fee.</p>
+<p>The person you talk to on the phone is the person who does the job. Derek answers calls, quotes and cleans, with no subcontractors. Duct Hunt is family-owned and local, not a franchise, and all work is guaranteed: if something isn't right, Derek will make it right. Hours are Monday to Friday, 8 AM to 7 PM, and next-day appointments are often open.</p>
+<h2>Gladstone FAQ</h2>
+<h3>Do you clean air ducts in Gladstone neighborhoods along North Oak Trafficway?</h3>
+<p>Yes. We cover all of Gladstone, including the subdivisions along North Oak Trafficway and the streets between NE 55th and NE 77th. Call with your street if you want to double check.</p>
+<h3>Is Gladstone close enough to North Kansas City for next-day service?</h3>
+<p>Yes. Gladstone is just north of North Kansas City, where Duct Hunt is based, and next-day appointments are often open. Call (816) 655-8105 and we'll check the calendar.</p>
+<h3>Which ZIP codes in Gladstone do you serve?</h3>
+<p>Gladstone uses ZIP codes 64118 and 64119.</p>
+<h2>Nearby areas</h2>
+<p>Gladstone is part of our Northland service area. See our <a href="/service-area/liberty/">Liberty page</a> and <a href="/service-area/parkville/">Parkville page</a>, or browse the <a href="/service-area/">full Kansas City metro service area</a>. We also clean in Kansas City North, Kearney, Smithville, Riverside and Platte City.</p>
+<h2>More about Gladstone</h2>
+<p>Learn more about <a href="https://en.wikipedia.org/wiki/Gladstone,_Missouri" target="_blank" rel="noopener">Gladstone, Missouri on Wikipedia</a>.</p>
+<h2>Get a quote for your Gladstone home</h2>
+<p>Call Derek at (816) 655-8105 or <a href="/quote/">request a free quote online</a>.</p>
+      </div>
+      <HeroButtons quoteHref="/quote/" />
+    </article>
+  </section>
+</Base>
+
+<style>
+  .art { background: var(--white); border: 2px solid var(--line); border-radius: 12px; padding: clamp(20px, 4vw, 56px); }
+  .art :global(.btn--white) { background: var(--blue); color: var(--white); border-color: var(--blue); }
+  .art :global(.btn--white:hover) { background: var(--blue-deep); border-color: var(--blue-deep); }
+  .art :global(.btn--ghost-light) { color: var(--blue-deep); border-color: var(--blue-deep); }
+  .art :global(.btn--ghost-light:hover) { background: var(--blue-deep); color: var(--white); }
+  .prose { font-size: 19px; line-height: 1.65; }
+  .prose :global(h2) { margin: 1.6em 0 0.5em; font-weight: 900; font-size: clamp(26px, 3vw, 34px); line-height: 1.1; letter-spacing: -0.02em; }
+  .prose :global(h3) { margin: 1.4em 0 0.4em; font-weight: 800; font-size: 23px; line-height: 1.2; }
+  .prose :global(p), .prose :global(ul), .prose :global(ol) { margin: 0 0 1em; }
+  .prose :global(li) { margin: 0.3em 0; }
+  .prose :global(a) { color: var(--blue-deep); font-weight: 700; }
+  .prose :global(> :first-child) { margin-top: 0; }
+</style>

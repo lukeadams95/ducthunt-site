@@ -90,7 +90,7 @@ If you want the longer version of the first-heat-of-the-season dust question, I 
 
 ## What I do and don't do
 
-I'd rather be clear about where my job ends. I clean air ducts and dryer vents. I can handle light repairs while I'm there, like taping a small hole or reattaching a loose or disconnected section of duct when it is easy to do on the spot. For major duct repairs I send you to another company. I also don't make medical promises. A cleaning is a cleaning. Less dust around the house is a fair thing to expect. A cure for anything is not.
+I'd rather be clear about where my job ends. I clean air ducts and [dryer vents](/services/dryer-vent-cleaning/). I can handle light repairs while I'm there, like taping a small hole or reattaching a loose or disconnected section of duct when it is easy to do on the spot. For major duct repairs I send you to another company. I also don't make medical promises. A cleaning is a cleaning. Less dust around the house is a fair thing to expect. A cure for anything is not.
 
 ## What to ask any company before you book
 

@@ -37,14 +37,20 @@ export const ductFaqs: Faq[] = [
   { q: 'Should I clean ducts before or after a remodel?', a: 'After the dusty work is finished.' },
   { q: 'What areas around Kansas City does Duct Hunt cover?', a: 'Duct Hunt focuses on suburban single-family homes across the Northland and nearby Kansas and Missouri suburbs listed on the service-area page, including Liberty, Gladstone, Parkville, and Overland Park.' },
   { q: 'How does Duct Hunt price air duct cleaning?', a: 'Derek gives an upfront price over the phone in most cases, so you usually skip an in-home estimate. The quoted price is the price you pay, with no hidden fees.' },
+  { q: 'How is the price set?', a: 'Derek usually gives an upfront price over the phone, based on the number of vents, the size of your home, and how easy the system is to reach. Dryer vent cleaning, if you add it, is a flat fee. Call (816) 655-8105.' },
+  { q: "What's included?", a: 'Every supply vent and register, the return vents and ducts, the main trunk lines, and the blower compartment, plus before and after photos and cleanup of the work area. The work is performed to NADCA standards.' },
+  { q: 'Is there a trip fee?', a: 'Call (816) 655-8105 and we will confirm for your address.' },
 ];
 
 export const dryerFaqs: Faq[] = [
   { q: 'How much does dryer vent cleaning cost?', a: 'Dryer vent cleaning is flat-fee. Call (816) 655-8105 for a quote.' },
+  { q: 'How is the price set?', a: "Dryer vent cleaning is a flat fee. Call (816) 655-8105 for a quote. The price you're quoted is the price you pay." },
+  { q: "What's included?", a: 'The full vent line from the dryer to the exterior, the transition duct behind the dryer, lint removed from the exterior opening, an airflow check, and before and after photos.' },
+  { q: 'Is there a trip fee?', a: 'Call (816) 655-8105 and we will confirm for your address.' },
   { q: 'What does dryer vent cleaning include?', a: 'The full vent line from the dryer to the exterior, the transition duct behind the dryer, lint removed from the exterior opening, and an airflow check when we finish, with before and after photos.' },
   { q: 'How often should I clean my dryer vent?', a: 'Generally once a year, more often for large families or long vent runs.' },
   { q: 'How long does it take?', a: 'Most dryer vent cleanings are quick, usually under an hour.' },
-  { q: 'Can you clean my air ducts at the same time?', a: 'Yes. You can book both for the same visit, and Derek handles the ducts and the dryer vent in one trip.', link: { href: '/services/air-duct-cleaning/', label: 'See Air Duct Cleaning' } },
+  { q: 'Can you clean my air ducts at the same time?', a: 'Yes, and many customers do both at once. You can book both for the same visit, and Derek handles the ducts and the dryer vent in one trip.', link: { href: '/services/air-duct-cleaning/', label: 'See Air Duct Cleaning' } },
   { q: 'Do you clean roof-exit dryer vents?', a: 'Call (816) 655-8105 and tell us where your vent exits. We will confirm with you.' },
   { q: 'Why is my dryer taking so long to dry clothes?', a: 'A clogged vent is one of the most common causes.' },
   { q: 'Is the price really flat?', a: "Yes. You get the price over the phone before we come out, and that's the price you pay. No hidden fees." },
@@ -76,6 +82,9 @@ export const faqCategories: FaqCategory[] = [
       { q: 'Are there any hidden fees?', a: "No. The price you're quoted is the price you pay." },
       { q: 'Will you try to upsell me?', a: "No. If there are optional add-ons that might help your home, Derek will explain them and let you decide. There's never any pressure." },
       { q: 'Is your work guaranteed?', a: "Yes, all work is guaranteed. If something isn't right, Derek will make it right." },
+      { q: 'How is the price set?', a: 'Air duct cleaning is quoted upfront over the phone in most cases, based on the number of vents, the size of your home, and how easy the system is to reach. Dryer vent cleaning is a flat fee. Call (816) 655-8105.' },
+      { q: "What's included in a dryer vent cleaning?", a: 'The full vent line from the dryer to the exterior, the transition duct behind the dryer, lint removed from the exterior opening, an airflow check, and before and after photos.' },
+      { q: 'Is there a trip fee?', a: 'Call (816) 655-8105 and we will confirm for your address.' },
     ],
   },
   {
@@ -84,7 +93,7 @@ export const faqCategories: FaqCategory[] = [
     items: [
       { q: 'How often should I have my air ducts cleaned?', a: "Generally every 3–5 years. Sooner if you've remodeled, have pets, or have allergy sufferers in the home." },
       { q: 'How long does air duct cleaning take?', a: 'Most homes take about 2 hours, depending on size and number of vents.' },
-      { q: "What's included in an air duct cleaning?", a: 'Supply and return vents, main trunk lines, and the blower area, plus before & after photos and cleanup of the work area.' },
+      { q: "What's included in an air duct cleaning?", a: 'Supply and return vents, main trunk lines, and the blower area, plus before and after photos and cleanup of the work area.' },
       { q: 'Do you follow industry standards?', a: 'Yes. Air duct cleaning is performed to NADCA standards.' },
       { q: 'How do I know if my ducts need cleaning?', a: 'Common signs: dust building up quickly, musty smells when the system runs, weak airflow, a recent remodel, or not knowing when they were last cleaned.' },
       { q: 'Will I see a difference?', a: "Many customers notice less dust and fresher-smelling air. You'll also get before & after photos so you can see exactly what was removed." },
@@ -136,7 +145,7 @@ export const faqCategories: FaqCategory[] = [
     items: [
       { q: 'Do you work with builders, remodelers, and house flippers?', a: 'Yes. Duct Hunt handles post-construction, post-remodel, and pre-sale duct cleaning with fast turnaround for project timelines.' },
       { q: 'Should I clean ducts before or after a remodel?', a: 'After the dusty work, such as drywall and floor sanding, is finished. Cleaning before that means the dust will just end up back in the ducts.' },
-      { q: 'Do you work with real estate agents?', a: 'Yes. Many local agents refer Duct Hunt to their buyers and sellers.' },
+      { q: 'Do you work with real estate agents?', a: 'Yes. Many local agents refer Duct Hunt to their buyers and sellers.', link: { href: '/services/builders-remodelers/', label: 'Duct cleaning for builders and remodelers' } },
     ],
   },
 ];

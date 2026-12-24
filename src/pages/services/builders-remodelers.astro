@@ -1,0 +1,94 @@
+---
+import Base from '../../layouts/Base.astro';
+import PhotoHero from '../../components/PhotoHero.astro';
+import HeroButtons from '../../components/HeroButtons.astro';
+import Chips from '../../components/Chips.astro';
+import H2 from '../../components/H2.astro';
+import FaqList from '../../components/FaqList.astro';
+import Callout from '../../components/Callout.astro';
+import { business } from '../../data/site';
+import type { Faq } from '../../data/faqs';
+
+const buildersFaqs: Faq[] = [
+  { q: 'Do you work with builders, remodelers, and house flippers?', a: 'Yes. Duct Hunt handles post-construction, post-remodel, and pre-sale duct cleaning, with before and after photos for your file.' },
+  { q: 'Should I clean ducts before or after a remodel?', a: 'After the dusty work, such as drywall and floor sanding, is finished. Cleaning before that means the dust can end up back in the ducts.' },
+  { q: 'Do you work with real estate agents?', a: 'Yes. Local agents refer Duct Hunt to their buyers and sellers.' },
+  { q: 'Can you clean the dryer vent on the same visit?', a: 'Yes, and many customers do both at once. Dryer vent cleaning is a flat fee.', link: { href: '/services/dryer-vent-cleaning/', label: 'See Dryer Vent Cleaning' } },
+  { q: 'How is the price set?', a: 'Derek usually quotes air duct cleaning upfront over the phone. Dryer vent cleaning is a flat fee. Call (816) 655-8105.' },
+  { q: 'Is there a trip fee?', a: 'Call (816) 655-8105 and we will confirm for your address.' },
+];
+const who = [
+  'Builders, remodelers, and house flippers who need post-construction or pre-sale cleaning',
+  'Real estate agents referring buyers or sellers',
+  'Homes with drywall dust and construction debris in the supplies, returns, trunk lines, and blower compartment, with cleanup of the work area',
+];
+const quoteHref = '/quote/?service=air-duct';
+---
+<Base
+  page="builders"
+  title="Duct Cleaning for Builders and Remodelers in Kansas City | Duct Hunt"
+  description="Post-construction, post-remodel and pre-sale air duct cleaning for Kansas City builders, remodelers and real estate agents. Upfront quotes and before and after photos."
+  faqs={buildersFaqs}
+>
+  <PhotoHero lead="Duct Cleaning for Builders, Remodelers," accent="and Pre-Sale Work in Kansas City" narrow>
+    <p class="lead">Post-construction, post-remodel, and pre-sale duct cleaning across the Kansas City metro, with before and after photos for your file.</p>
+    <HeroButtons quoteHref={quoteHref} />
+    <Chips items={['4.9★ Google', 'Upfront Pricing', 'Next-Day Availability', 'All Work Guaranteed']} />
+  </PhotoHero>
+
+  <section class="sec paper">
+    <div class="wrap-880 center">
+      <p class="body-lg answer" style="margin:0"><strong>Yes. Duct Hunt handles post-construction, post-remodel, and pre-sale air duct cleaning, and can clear the dryer vent on the same visit.</strong> Owner Derek Craig quotes the work upfront, does the job himself, and shows you before and after photos so you can document the job before move-in or listing.</p>
+    </div>
+  </section>
+
+  <section id="timing" class="sec white">
+    <div class="wrap-880">
+      <H2 lead="Should the Ducts Be Cleaned" sub="Before or After the Remodel?" />
+      <p class="body-lg" style="margin:24px 0 0">After the dusty work is finished, such as drywall and floor sanding. Cleaning before that means the dust can end up back in the ducts.</p>
+      <p class="body-lg" style="margin:18px 0 0">Romond H. wrote, "He noticed I was still installing some drywall and needed to sand the floors. He turned my money down and recommended that I finish first, then get my duct work cleaned. I appreciate the up front honesty."</p>
+    </div>
+  </section>
+
+  <section id="who" class="sec paper">
+    <div class="wrap-880">
+      <H2 lead="Who This Is" sub="For" />
+      <ul class="price-list">
+        {who.map((w) => <li><span aria-hidden="true">→</span><span>{w}</span></li>)}
+      </ul>
+      <p class="body-lg" style="margin:24px 0 0">Agents already refer Derek. Veronica B. wrote, "I've also referred him to many of my clients."</p>
+      <p class="body-lg" style="margin:18px 0 0">See <a href="/services/air-duct-cleaning/" class="tel-link">air duct cleaning</a> and <a href="/services/dryer-vent-cleaning/" class="tel-link">dryer vent cleaning</a>, check the <a href="/service-area/" class="tel-link">service area</a>, or <a href="/quote/" class="tel-link">request a free quote</a>.</p>
+    </div>
+  </section>
+
+  <section id="quotes" class="sec white">
+    <div class="wrap-880">
+      <H2 lead="What's Included" sub="and How Quotes Work" />
+      <p class="body-lg" style="margin:24px 0 0">Air duct cleaning covers every supply vent and register, the return vents and ducts, the main trunk lines, and the blower compartment, with before and after photos and cleanup of the work area. The work is performed to NADCA standards.</p>
+      <p class="body-lg" style="margin:18px 0 0">Air ducts are quoted upfront over the phone from vent count, home size, and access. Dryer vents are a flat fee. The price you're quoted is the price you pay. If you are asking about a trip fee, call <a href={business.tel} class="tel-link">{business.phone}</a> and we will confirm for your address.</p>
+      <p class="body-lg" style="margin:18px 0 0">Scheduling is often next day, depending on the calendar. Most homes take about 2 hours, and a dryer vent is usually under an hour.</p>
+    </div>
+  </section>
+
+  <section class="sec paper">
+    <div class="wrap-880">
+      <H2 lead="Builders and Remodelers" sub="FAQ" />
+      <FaqList faqs={buildersFaqs} maxw="960px" />
+    </div>
+  </section>
+
+  <Callout
+    on="dark"
+    lead="Have a project coming up?"
+    sub="Call Derek for an upfront quote."
+    cta="Call (816) 655-8105"
+    href={business.tel}
+  />
+</Base>
+
+<style>
+  .tel-link { color: var(--blue); font-weight: 800; }
+  .price-list { list-style: none; margin: 20px 0 0; padding: 0; border-top: 2px solid var(--line); }
+  .price-list li { padding: 14px 0; border-bottom: 2px solid var(--line); display: grid; grid-template-columns: 36px 1fr; font-size: 18px; }
+  .price-list li span:first-child { font-weight: 900; }
+</style>

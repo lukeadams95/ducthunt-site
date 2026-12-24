@@ -17,7 +17,7 @@ The short answers already live on our [FAQ](/faq/). The [air duct cleaning](/ser
 
 ## 1. The quote, over the phone
 
-You do not need an in-home estimate for a normal house. Call (816) 655-8105 and tell me about the home: roughly how many supply and return vents you have, the size of the house, and how easy the ducts and the blower compartment are to reach. If you also want the dryer vent cleaned on the same visit, tell me that too. Dryer vent cleaning is a flat fee, so it's simple to add, and I can often do both in one trip.
+You do not need an in-home estimate for a normal house. Call (816) 655-8105 and tell me about the home: roughly how many supply and return vents you have, the size of the house, and how easy the ducts and the blower compartment are to reach. If you also want the [dryer vent](/services/dryer-vent-cleaning/) cleaned on the same visit, tell me that too. Dryer vent cleaning is a flat fee, so it's simple to add, and I can often do both in one trip.
 
 I can usually give you an upfront price on that call. The price you're quoted is the price you pay. No hidden fees. I don't publish prices in this post because every house is a little different, and I'd rather quote yours than guess.
 

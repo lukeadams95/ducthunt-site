@@ -113,7 +113,7 @@ const serve = [
       <H2 lead="Who We Serve" sub="in Kansas City" center />
       <div class="grid grid-300" style="margin-top:48px">
         {serve.map((w) => (
-          <div class="serve"><h3>{w.t}</h3><p>{w.d}</p></div>
+          <div class="serve"><h3>{w.t}</h3>{w.t === 'Homeowners' ? <p>Cleaner air and a safer <a href="/services/dryer-vent-cleaning/">dryer vent</a> for your Kansas City home, from a local owner.</p> : <p>{w.d}</p>}</div>
         ))}
       </div>
     </div>

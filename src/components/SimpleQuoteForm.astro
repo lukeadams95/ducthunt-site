@@ -18,7 +18,7 @@ const { variant, source } = Astro.props;
       <input name="email" type="email" aria-label="Email" placeholder="Email" autocomplete="email" />
       <select name="service" aria-label="Service needed">{serviceOptions.map((o) => <option>{o}</option>)}</select>
       <select name="ctype" aria-label="Customer type">{customerTypes.map((o) => <option>{o}</option>)}</select>
-      <input name="company" tabindex="-1" autocomplete="off" aria-hidden="true" class="sqf__hp" />
+      <input name="company" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="Company" class="sqf__hp" />
       <button type="submit" class="sqf__btn">Send Request →</button>
     </form>
     <div class="sqf__ts" data-turnstile></div>

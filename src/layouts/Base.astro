@@ -33,6 +33,7 @@ interface Props {
   article?: { published: string; modified: string };
 }
 const { title, description, page, ogImage = heroPhoto, ogAlt = 'Duct Hunt trailer outside a Kansas City home', faqs, pageServices = [], noindex = false, extraSchema = [], article } = Astro.props;
+const isPreviewBuild = Boolean(process.env.CF_PAGES_BRANCH && process.env.CF_PAGES_BRANCH !== 'main');
 
 const svc = services.find((s) => s.key === page);
 const quoteHref = svc ? `/quote/?service=${svc.slug}` : '/quote/';
@@ -90,13 +91,6 @@ const schema = {
           s.async = true;
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-J47KQV5GP8';
           document.head.appendChild(s);
-          if (location.hostname === 'ducthunt-site.pages.dev') {
-            var f = document.createElement('script');
-            f.defer = true;
-            f.src = 'https://cdn.feedbucket.app/assets/feedbucket.js';
-            f.dataset.feedbucket = 'xZ4S7xfzJBamUHfibWaW';
-            document.head.appendChild(f);
-          }
         }
         events.forEach(function (type) {
           addEventListener(type, load, { capture: true, passive: true });
@@ -106,6 +100,9 @@ const schema = {
         else setTimeout(load, 15000);
       })();
     </script>
+    {isPreviewBuild && (
+      <script is:inline defer src="https://cdn.feedbucket.app/assets/feedbucket.js" data-feedbucket="xZ4S7xfzJBamUHfibWaW"></script>
+    )}
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}

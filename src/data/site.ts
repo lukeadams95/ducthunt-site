@@ -47,6 +47,7 @@ export type PageKey =
   | 'services'
   | 'duct'
   | 'dryer'
+  | 'builders'
   | 'reviews'
   | 'why'
   | 'area'
@@ -108,6 +109,7 @@ export const crumbsFor = (page: PageKey): { name: string; href: string }[] => {
     services: [svcs],
     duct: [svcs, { name: 'Air Duct Cleaning', href: '/services/air-duct-cleaning/' }],
     dryer: [svcs, { name: 'Dryer Vent Cleaning', href: '/services/dryer-vent-cleaning/' }],
+    builders: [svcs, { name: 'Builders and Remodelers', href: '/services/builders-remodelers/' }],
     reviews: [{ name: 'Reviews', href: '/reviews/' }],
     why: [{ name: 'Why Duct Hunt', href: '/why-duct-hunt/' }],
     area: [{ name: 'Service Area', href: '/service-area/' }],

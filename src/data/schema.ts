@@ -48,7 +48,6 @@ export const businessNode = (img: { logo: { src: string; width: number; height: 
   openingHoursSpecification: business.hours.flatMap((h) =>
     'opens' in h ? [{ '@type': 'OpeningHoursSpecification', dayOfWeek: h.schemaDays, opens: h.opens, closes: h.closes }] : [],
   ),
-  aggregateRating: { '@type': 'AggregateRating', ratingValue: business.rating, reviewCount: business.reviewCount, bestRating: 5 },
 });
 
 export const websiteNode = () => ({

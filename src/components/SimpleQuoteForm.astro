@@ -8,16 +8,22 @@ interface Props {
   source: string;
 }
 const { variant, source } = Astro.props;
+const fid = (field: string) => `sqf-${source}-${field}`;
 ---
 <div class:list={['sqf', `sqf--${variant}`]} data-quote-wrap>
   <div data-quote-open>
     <slot name="head" />
     <form class="sqf__form" data-source={source}>
-      <input name="name" required aria-label="Name" placeholder="Name" autocomplete="name" />
-      <input name="phone" type="tel" required aria-label="Phone" placeholder="Phone" autocomplete="tel" />
-      <input name="email" type="email" aria-label="Email" placeholder="Email" autocomplete="email" />
-      <select name="service" aria-label="Service needed">{serviceOptions.map((o) => <option>{o}</option>)}</select>
-      <select name="ctype" aria-label="Customer type">{customerTypes.map((o) => <option>{o}</option>)}</select>
+      <label class="sr-only" for={fid('name')}>Name</label>
+      <input id={fid('name')} name="name" required aria-label="Name" placeholder="Name" autocomplete="name" />
+      <label class="sr-only" for={fid('phone')}>Phone</label>
+      <input id={fid('phone')} name="phone" type="tel" required aria-label="Phone" placeholder="Phone" autocomplete="tel" />
+      <label class="sr-only" for={fid('email')}>Email</label>
+      <input id={fid('email')} name="email" type="email" aria-label="Email" placeholder="Email" autocomplete="email" />
+      <label class="sr-only" for={fid('service')}>Service needed</label>
+      <select id={fid('service')} name="service" aria-label="Service needed">{serviceOptions.map((o) => <option>{o}</option>)}</select>
+      <label class="sr-only" for={fid('ctype')}>Customer type</label>
+      <select id={fid('ctype')} name="ctype" aria-label="Customer type">{customerTypes.map((o) => <option>{o}</option>)}</select>
       <input name="company" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="Company" class="sqf__hp" />
       <button type="submit" class="sqf__btn">Send Request →</button>
     </form>

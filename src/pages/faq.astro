@@ -25,7 +25,8 @@ import { faqReviews } from '../data/reviews';
       <nav aria-label="FAQ categories" class="ftabs__nav">
         {faqCategories.map((c) => <a href={`#${c.id}`}>{c.title}</a>)}
       </nav>
-      <label class="ftabs__search">
+      <label class="ftabs__search" for="faq-search">
+        <span class="sr-only">Search questions</span>
         <span aria-hidden="true">⌕</span>
         <input type="search" id="faq-search" aria-label="Search questions" placeholder="Search questions" autocomplete="off" />
       </label>

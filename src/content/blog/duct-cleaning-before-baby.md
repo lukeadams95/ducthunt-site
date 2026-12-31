@@ -39,7 +39,7 @@ If you're making a list, here's the order I'd use. Finish any painting or constr
 
 ## How the visit works when you're getting the house ready
 
-Call (816) 655-8105 or [request a quote](/quote/). I answer the phone, I give you the price, and I'm the person who shows up. No subcontractors or rotating crews.
+Call [(816) 655-8105](tel:+18166558105) or [request a quote](/quote/). I answer the phone, I give you the price, and I'm the person who shows up. No subcontractors or rotating crews.
 
 You do need to be home, both so I can get in and so we can do a quick walkthrough when the job is done. To prepare, clear a path to your vents, the furnace, and the dryer, and secure pets if you can. That's the same prep I ask of every job. There's a little more on that on the [FAQ](/faq/) page.
 
@@ -57,7 +57,7 @@ If your due date is close, say so when you call. I'll tell you what I can actual
 A lot of families want that done as part of getting the house ready. I can clean the ducts and the dryer vent beforehand. I won't make health claims about it.
 
 **How soon can you come out?**
-Often the next day, depending on the schedule. Call (816) 655-8105 and I'll tell you what's open.
+Often the next day, depending on the schedule. Call [(816) 655-8105](tel:+18166558105) and I'll tell you what's open.
 
 **Do I need to be home?**
 Yes, for access to the home and a quick walkthrough when the job is done.
@@ -73,4 +73,4 @@ Yes. Upfront price over the phone, no hidden fees. The price you're quoted is th
 
 ## Call or request a quote
 
-If you want the ducts and the dryer vent cleaned before a new baby comes home, call me at (816) 655-8105 or [request a free quote](/quote/). I'll tell you the price, the timing, and whether I can do both in one visit.
+If you want the ducts and the dryer vent cleaned before a new baby comes home, call me at [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/). I'll tell you the price, the timing, and whether I can do both in one visit.

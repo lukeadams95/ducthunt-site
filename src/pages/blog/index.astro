@@ -28,7 +28,7 @@ const url = `${SITE}/blog/`;
               <article>
                 <h2 class="post__h"><a href={`/blog/${p.id}/`}>{p.data.title}</a></h2>
                 <p class="post__meta"><time datetime={isoDate(p.data.date)}>{displayDate(p.data.date)}</time></p>
-                <p class="post__ex">{p.data.description}</p>
+                <p class="post__ex">{p.data.description.split('(816) 655-8105').map((part, i) => (i > 0 ? <><a href="tel:+18166558105">(816) 655-8105</a>{part}</> : part))}</p>
                 <p class="post__more"><a href={`/blog/${p.id}/`} aria-hidden="true" tabindex="-1">Read more →</a></p>
               </article>
             </li>

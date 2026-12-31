@@ -118,4 +118,4 @@ More answers are on the [FAQ](/faq/) page.
 
 ## When the dust keeps coming back
 
-If you've cleaned the vents and the dust keeps coming back, call me at (816) 655-8105 or [request a free quote](/quote/). You'll get an upfront price, both sides of the system cleaned, and before and after photos to prove it. Read what customers say on the [reviews](/reviews/) page.
+If you've cleaned the vents and the dust keeps coming back, call me at [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/). You'll get an upfront price, both sides of the system cleaned, and before and after photos to prove it. Read what customers say on the [reviews](/reviews/) page.

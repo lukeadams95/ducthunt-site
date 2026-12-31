@@ -81,7 +81,7 @@ If the dryer is in a tight closet or the furnace is somewhere hard to reach, tel
 
 ## How booking works
 
-Call (816) 655-8105 or [request a quote](/quote/). I answer the phone, I give you the price, and I'm the one who shows up. I'm Derek Craig, the owner. No subcontractors, no rotating crews.
+Call [(816) 655-8105](tel:+18166558105) or [request a quote](/quote/). I answer the phone, I give you the price, and I'm the one who shows up. I'm Derek Craig, the owner. No subcontractors, no rotating crews.
 
 I'll give you an upfront price over the phone, usually without an in-home estimate. No hidden fees. If something isn't right, I'll make it right. All work is guaranteed.
 
@@ -100,7 +100,7 @@ Yes. Add the dryer vent to a duct cleaning and I'll do both in the same visit, w
 Most homes take about two hours for the ducts. The dryer vent is usually under an hour.
 
 **How soon can you come out?**
-Often the next day, depending on the schedule. December gets busy, so call early. (816) 655-8105.
+Often the next day, depending on the schedule. December gets busy, so call early. [(816) 655-8105](tel:+18166558105).
 
 **Do I need to be home?**
 Yes, for access and a quick walkthrough when the job is done.
@@ -113,4 +113,4 @@ Yes. I give you the price over the phone. No hidden fees. The price you're quote
 
 ## Get the house ready before the guests
 
-If you're hosting this season and the dust keeps coming back, or the dryer is already slow, call me at (816) 655-8105 or [request a free quote](/quote/). I'll tell you the price, the timing, and whether I can do the ducts and the dryer vent in one visit.
+If you're hosting this season and the dust keeps coming back, or the dryer is already slow, call me at [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/). I'll tell you the price, the timing, and whether I can do the ducts and the dryer vent in one visit.

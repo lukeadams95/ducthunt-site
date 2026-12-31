@@ -42,7 +42,7 @@ const lcp = await pageHero();
         <div id="q-done" role="status" class="qdone" tabindex="-1" hidden>
           <span aria-hidden="true" class="qdone__check">✓</span>
           <h2>Thanks, <span id="q-first">there</span>! Your quote request is in.</h2>
-          <p>Derek will reach out soon. Need it faster? Call {business.phone}.</p>
+          <p>Derek will reach out soon. Need it faster? Call <a href={business.tel}>{business.phone}</a>.</p>
           <div class="btn-row is-center mt28">
             <a href={business.tel} class="btn btn--ink" style="border:0">Call {business.phone}</a>
             <a href="/" class="btn btn--ghost-ink">Back to Homepage</a>

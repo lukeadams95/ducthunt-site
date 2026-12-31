@@ -88,7 +88,7 @@ If the vent is clear and the airflow is good but the dryer still takes forever, 
 
 ## Getting it done
 
-Dryer vent cleaning is a flat fee. Call me at (816) 655-8105 for a quote. I'm often able to come out the next day, and you'll get a reminder with an arrival time before I show up. I do the work myself, no subcontractors. I work across the Kansas City suburbs on both sides of the state line, from Liberty, Gladstone and Parkville to Overland Park, Olathe and Lee's Summit. The [service area page](/service-area/) has the full list.
+Dryer vent cleaning is a flat fee. Call me at [(816) 655-8105](tel:+18166558105) for a quote. I'm often able to come out the next day, and you'll get a reminder with an arrival time before I show up. I do the work myself, no subcontractors. I work across the Kansas City suburbs on both sides of the state line, from Liberty, Gladstone and Parkville to Overland Park, Olathe and Lee's Summit. The [service area page](/service-area/) has the full list.
 
 If you're thinking about having your air ducts cleaned too, I can do both in one visit. A lot of customers do. You can read more on the [dryer vent cleaning page](/services/dryer-vent-cleaning/) or [request a free quote](/quote/) and I'll get back to you. The homepage also covers [dryer vent cleaning in Kansas City](/).
 
@@ -109,10 +109,10 @@ Yes. Lint is highly flammable, and a clogged vent traps heat. Regular cleaning i
 Usually under an hour.
 
 **How much does it cost?**
-It's a flat fee. Call (816) 655-8105 for a quote. The price you're quoted is the price you pay.
+It's a flat fee. Call [(816) 655-8105](tel:+18166558105) for a quote. The price you're quoted is the price you pay.
 
 **Do you clean roof-exit dryer vents?**
-Call (816) 655-8105 and tell me where your vent exits. I'll confirm with you.
+Call [(816) 655-8105](tel:+18166558105) and tell me where your vent exits. I'll confirm with you.
 
 **Can you clean my dryer vent and air ducts in the same visit?**
 Yes, and many customers do both at once. See [air duct cleaning](/services/air-duct-cleaning/) for what that covers.

@@ -53,7 +53,7 @@ import { faqReviews } from '../data/reviews';
                   </h3>
                   <div id={`${qid}-a`} role="region" class="acc__panel">
                     <div>
-                      <p class="acc__a">{f.a}</p>
+                      <p class="acc__a">{f.a.split('(816) 655-8105').map((part, i) => (i > 0 ? <><a href="tel:+18166558105">(816) 655-8105</a>{part}</> : part))}</p>
                       {f.link && <p class="acc__more"><a href={f.link.href}>{f.link.label} →</a></p>}
                       <p class="acc__self"><a href={`#${qid}`} data-self>Link to this question</a></p>
                     </div>

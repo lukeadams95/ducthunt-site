@@ -114,10 +114,10 @@ Yes, for access to the home and a quick walkthrough when the job is done. That's
 Most homes take about two hours, depending on size and number of vents.
 
 **How do I get a price?**
-Call (816) 655-8105. I can usually give you an upfront price over the phone. The price you're quoted is the price you pay.
+Call [(816) 655-8105](tel:+18166558105). I can usually give you an upfront price over the phone. The price you're quoted is the price you pay.
 
 More answers are on the [FAQ](/faq/) page.
 
 ## See what came out of your ducts
 
-If you want proof, not promises, call me at (816) 655-8105 or [request a free quote](/quote/). You'll get an upfront price, the owner at your door, and before and after photos of your own ducts. You can also read what customers say on the [reviews](/reviews/) page.
+If you want proof, not promises, call me at [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/). You'll get an upfront price, the owner at your door, and before and after photos of your own ducts. You can also read what customers say on the [reviews](/reviews/) page.

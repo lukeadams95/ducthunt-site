@@ -95,7 +95,7 @@ I answer the phone, give the quote and do the work myself. No subcontractors and
 
 I work across the Kansas City suburbs on both sides of the state line, from Liberty, Gladstone and Parkville to Overland Park, Olathe and Lee's Summit. The [service area page](/service-area/) has the full list.
 
-Call me at (816) 655-8105 or [request a free quote](/quote/) and I'll get back to you. If you'd like to add your dryer vent while I'm there, I can do both in one visit.
+Call me at [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/) and I'll get back to you. If you'd like to add your dryer vent while I'm there, I can do both in one visit.
 
 ## FAQ
 

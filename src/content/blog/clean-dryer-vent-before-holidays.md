@@ -92,7 +92,7 @@ If the air ducts are also due, I can do both in the same visit. Many customers d
 
 ## How booking works
 
-Call (816) 655-8105 or [request a quote](/quote/). I answer the phone, I give you the price, and I'm the one who shows up. No subcontractors, no rotating crews.
+Call [(816) 655-8105](tel:+18166558105) or [request a quote](/quote/). I answer the phone, I give you the price, and I'm the one who shows up. No subcontractors, no rotating crews.
 
 I can often come out the next day, depending on what's already on the schedule. You'll get a reminder before the appointment with an arrival time, and you'll need to be home for access and a quick walkthrough. No hidden fees. All work is guaranteed. If something isn't right, I'll make it right.
 
@@ -107,7 +107,7 @@ Generally once a year. More often for large households or long vent runs.
 Usually under an hour.
 
 **How much does it cost?**
-It's a flat fee. Call (816) 655-8105 for a quote.
+It's a flat fee. Call [(816) 655-8105](tel:+18166558105) for a quote.
 
 **How soon can you come out?**
 Often the next day, depending on the schedule. December gets busy, so call before your guests arrive or before you leave town.
@@ -120,4 +120,4 @@ Clear a path to the dryer and secure pets if you can. More answers are on the [F
 
 ## Get the dryer ready for the busy weeks
 
-Whether you're hosting or heading out of town, call me at (816) 655-8105 or [request a free quote](/quote/). Flat fee, usually under an hour, and often next day.
+Whether you're hosting or heading out of town, call me at [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/). Flat fee, usually under an hour, and often next day.

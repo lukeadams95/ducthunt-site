@@ -96,4 +96,4 @@ Usually under an hour, and it's a flat fee. Call for a quote.
 **Can you clean the dryer vent and air ducts in the same visit?**
 Yes, and many customers do both at once.
 
-If your dryer is showing any of these signs, call (816) 655-8105 or [request a free quote](/quote/). For the details on what's included, see [dryer vent cleaning](/services/dryer-vent-cleaning/).
+If your dryer is showing any of these signs, call (816) 655-8105 or [request a free quote](/quote/). For the details on what's included, see [dryer vent cleaning](/services/dryer-vent-cleaning/). You can also read about [dryer vent cleaning in Kansas City](/) on the homepage.

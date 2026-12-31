@@ -11,13 +11,13 @@ If you have never had the ducts cleaned, the visit can feel like a mystery: who 
 
 I'm Derek Craig, the owner of Duct Hunt. I answer the phone, I give you the price, and I do the work myself. No subcontractors and no rotating crew. Air duct cleaning is performed to NADCA standards. You get an upfront price over the phone, no hidden fees, before and after photos, and all work is guaranteed. If something isn't right, I'll make it right.
 
-[Get a Free Quote](/quote/), or call (816) 655-8105.
+[Get a Free Quote](/quote/), or call [(816) 655-8105](tel:+18166558105).
 
 The short answers already live on our [FAQ](/faq/). The [air duct cleaning](/services/air-duct-cleaning/) page covers what's included. This post is the longer walk through the day itself.
 
 ## 1. The quote, over the phone
 
-You do not need an in-home estimate for a normal house. Call (816) 655-8105 and tell me about the home: roughly how many supply and return vents you have, the size of the house, and how easy the ducts and the blower compartment are to reach. If you also want the [dryer vent](/services/dryer-vent-cleaning/) cleaned on the same visit, tell me that too. Dryer vent cleaning is a flat fee, so it's simple to add, and I can often do both in one trip.
+You do not need an in-home estimate for a normal house. Call [(816) 655-8105](tel:+18166558105) and tell me about the home: roughly how many supply and return vents you have, the size of the house, and how easy the ducts and the blower compartment are to reach. If you also want the [dryer vent](/services/dryer-vent-cleaning/) cleaned on the same visit, tell me that too. Dryer vent cleaning is a flat fee, so it's simple to add, and I can often do both in one trip.
 
 I can usually give you an upfront price on that call. The price you're quoted is the price you pay. No hidden fees. I don't publish prices in this post because every house is a little different, and I'd rather quote yours than guess.
 
@@ -110,6 +110,6 @@ Yes. All work is guaranteed. If something isn't right, I'll make it right.
 
 ## Call for an upfront price
 
-If you want to know what the visit will look like in your house, [request a quote](/quote/) or call (816) 655-8105. I'll give you an upfront price over the phone and walk you through the rest from there.
+If you want to know what the visit will look like in your house, [request a quote](/quote/) or call [(816) 655-8105](tel:+18166558105). I'll give you an upfront price over the phone and walk you through the rest from there.
 
 ---

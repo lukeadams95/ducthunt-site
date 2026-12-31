@@ -68,7 +68,7 @@ A quick pass at the lint trap or the outside flap leaves most of the lint in pla
 
 It's a flat fee with no surprise charges, it usually takes under an hour, and I can often get out the next day. The work is performed to NADCA standards and all of it is guaranteed. If something isn't right, I'll make it right.
 
-If your vent exits through the roof, call (816) 655-8105 and tell me where it comes out. I'll confirm what's involved before we book.
+If your vent exits through the roof, call [(816) 655-8105](tel:+18166558105) and tell me where it comes out. I'll confirm what's involved before we book.
 
 A lot of customers have the dryer vent done in the same visit as their air ducts. Molly B. had me do "our dryer vent and dryer duct all together for a flat fee." If the ducts are on your list too, mention it when you call and I'll quote both.
 
@@ -96,4 +96,4 @@ Usually under an hour, and it's a flat fee. Call for a quote.
 **Can you clean the dryer vent and air ducts in the same visit?**
 Yes, and many customers do both at once.
 
-If your dryer is showing any of these signs, call (816) 655-8105 or [request a free quote](/quote/). For the details on what's included, see [dryer vent cleaning](/services/dryer-vent-cleaning/). You can also read about [dryer vent cleaning in Kansas City](/) on the homepage.
+If your dryer is showing any of these signs, call [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/). For the details on what's included, see [dryer vent cleaning](/services/dryer-vent-cleaning/). You can also read about [dryer vent cleaning in Kansas City](/) on the homepage.

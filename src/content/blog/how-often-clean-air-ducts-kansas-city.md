@@ -17,7 +17,7 @@ I'm Derek Craig, the owner of Duct Hunt. I clean air ducts and dryer vents acros
 - **Sooner if:** you've remodeled, you have pets, or you don't know when they were last cleaned.
 - **Dryer vent:** generally once a year. More often for large households or long vent runs.
 - **The easiest tell:** dust that comes back fast after you clean.
-- **Not sure?** Call (816) 655-8105 and ask. I'll give you a straight answer and an upfront price.
+- **Not sure?** Call [(816) 655-8105](tel:+18166558105) and ask. I'll give you a straight answer and an upfront price.
 
 ## Why there isn't one number for every house
 
@@ -108,4 +108,4 @@ More answers are on the [FAQ](/faq/) page.
 
 ## Get a straight answer for your house
 
-If you're not sure where your home falls, call me at (816) 655-8105 or [request a free quote](/quote/). I'll ask a few questions, tell you honestly whether it's time, and give you an upfront price if it is.
+If you're not sure where your home falls, call me at [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/). I'll ask a few questions, tell you honestly whether it's time, and give you an upfront price if it is.

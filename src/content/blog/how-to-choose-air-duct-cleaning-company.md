@@ -115,7 +115,7 @@ You can read more from customers on the [reviews page](/reviews/) or see more ab
 ## FAQs about hiring an air duct cleaning company
 
 **How much does air duct cleaning cost?**
-It's priced on the number of vents and the size of your home. Call (816) 655-8105 and I can usually give you an upfront price over the phone. The price you're quoted is the price you pay.
+It's priced on the number of vents and the size of your home. Call [(816) 655-8105](tel:+18166558105) and I can usually give you an upfront price over the phone. The price you're quoted is the price you pay.
 
 **Are there any hidden fees?**
 No.
@@ -134,4 +134,4 @@ Yes, and many customers do both at once.
 
 ## Ready to ask me those questions?
 
-Call (816) 655-8105 or [request a free quote](/quote/). You can also see what's included in [air duct cleaning](/services/air-duct-cleaning/) or check the [FAQ](/faq/) for anything I didn't cover.
+Call [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/). You can also see what's included in [air duct cleaning](/services/air-duct-cleaning/) or check the [FAQ](/faq/) for anything I didn't cover.

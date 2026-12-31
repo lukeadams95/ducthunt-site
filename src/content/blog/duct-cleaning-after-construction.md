@@ -113,4 +113,4 @@ No. The work area is cleaned up before I leave.
 
 ## Finishing a project? Let's time it right
 
-Call (816) 655-8105 and tell me where the project stands. If it's too early, I'll tell you. When it's time, [request a free quote](/quote/). You can read more about [air duct cleaning](/services/air-duct-cleaning/) or check the [FAQ](/faq/).
+Call [(816) 655-8105](tel:+18166558105) and tell me where the project stands. If it's too early, I'll tell you. When it's time, [request a free quote](/quote/). You can read more about [air duct cleaning](/services/air-duct-cleaning/) or check the [FAQ](/faq/).

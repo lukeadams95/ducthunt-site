@@ -71,7 +71,7 @@ Kyle L. summed up what most people care about: "There were no surprise fees invo
 
 If your house has a real reason (a remodel, a mystery history, dust that won't quit, weak airflow, or ducts that have never been touched), then yes, a cleaning is usually worth it. If none of that fits, change the filter and save your money for now.
 
-If you're on the fence, call me at (816) 655-8105 and tell me about the house: roughly how big it is, how many vents, and why you're thinking about it now. I'll give you an upfront price, or I'll tell you it can wait. Either way you'll get a straight answer. You can also [request a free quote](/quote/) online.
+If you're on the fence, call me at [(816) 655-8105](tel:+18166558105) and tell me about the house: roughly how big it is, how many vents, and why you're thinking about it now. I'll give you an upfront price, or I'll tell you it can wait. Either way you'll get a straight answer. You can also [request a free quote](/quote/) online.
 
 ## FAQ
 
@@ -93,6 +93,6 @@ No. The price you're quoted is the price you pay.
 **Can you do the dryer vent the same day?**
 Yes, and a lot of customers do both at once. Mention it when you call.
 
-[Get a Free Quote](/quote/), or call (816) 655-8105.
+[Get a Free Quote](/quote/), or call [(816) 655-8105](tel:+18166558105).
 
 Not sure whether a new filter is enough? Read [furnace filter changes vs duct cleaning](/blog/furnace-filter-vs-duct-cleaning/) for what each one does.

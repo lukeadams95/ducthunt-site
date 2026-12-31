@@ -18,7 +18,7 @@ I'm Derek Craig, the owner of Duct Hunt. I clean air ducts and dryer vents acros
 - **Do now:** change the furnace filter, and look at when the dryer vent was last cleaned.
 - **Schedule soon:** the dryer vent if it's been more than a year, and the ducts if the dust keeps coming back.
 - **Can wait:** ducts that were cleaned in the last few years with no signs, and anything you're about to remodel.
-- **Not sure?** Call (816) 655-8105. I'll give you a straight answer and an upfront price.
+- **Not sure?** Call [(816) 655-8105](tel:+18166558105). I'll give you a straight answer and an upfront price.
 
 ## Do now: the five-minute stuff
 
@@ -115,10 +115,10 @@ Yes, and many customers do both at once.
 Often the next day, depending on the schedule. You'll get a reminder with an arrival time.
 
 **How do I get a price?**
-Call (816) 655-8105. I can usually give you an upfront price over the phone.
+Call [(816) 655-8105](tel:+18166558105). I can usually give you an upfront price over the phone.
 
 More answers are on the [FAQ](/faq/) page.
 
 ## Start the year with a straight answer
 
-If you're not sure whether your ducts or dryer vent need attention this year, call me at (816) 655-8105 or [request a free quote](/quote/). I'll tell you honestly what needs doing now, what can wait, and what it costs.
+If you're not sure whether your ducts or dryer vent need attention this year, call me at [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/). I'll tell you honestly what needs doing now, what can wait, and what it costs.

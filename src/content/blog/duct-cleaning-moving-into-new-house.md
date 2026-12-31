@@ -104,7 +104,7 @@ After the dusty work, like drywall and floor sanding, is finished. Cleaning befo
 Yes, and many customers do both at once.
 
 **How much does it cost?**
-Air duct cleaning is priced on the number of vents and the size of your home. Call (816) 655-8105 and I can usually give you an upfront price over the phone, with no in-home estimate needed. Dryer vent cleaning is a flat fee. The price you're quoted is the price you pay.
+Air duct cleaning is priced on the number of vents and the size of your home. Call [(816) 655-8105](tel:+18166558105) and I can usually give you an upfront price over the phone, with no in-home estimate needed. Dryer vent cleaning is a flat fee. The price you're quoted is the price you pay.
 
 **How long does it take?**
 Most homes take about 2 hours for the air ducts. A dryer vent usually takes under an hour.
@@ -117,4 +117,4 @@ No. The work area is cleaned up before I leave.
 
 ## Get your new house started right
 
-If you just bought a house in the Kansas City area, give me a call at (816) 655-8105 or [request a free quote](/quote/). Not sure it's needed yet? Read [is air duct cleaning worth it](/blog/is-air-duct-cleaning-worth-it/). You can read more about [air duct cleaning](/services/air-duct-cleaning/) and [dryer vent cleaning](/services/dryer-vent-cleaning/), or check the [FAQ](/faq/) for anything I didn't cover here.
+If you just bought a house in the Kansas City area, give me a call at [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/). Not sure it's needed yet? Read [is air duct cleaning worth it](/blog/is-air-duct-cleaning-worth-it/). You can read more about [air duct cleaning](/services/air-duct-cleaning/) and [dryer vent cleaning](/services/dryer-vent-cleaning/), or check the [FAQ](/faq/) for anything I didn't cover here.

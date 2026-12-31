@@ -133,4 +133,4 @@ Often next day. Call and I'll tell you what I have open.
 
 ## Not sure which one you need?
 
-Call me at (816) 655-8105 or [request a free quote](/quote/). Tell me how old the filter is and what the dust has been doing, and I'll tell you honestly whether a cleaning is worth it yet.
+Call me at [(816) 655-8105](tel:+18166558105) or [request a free quote](/quote/). Tell me how old the filter is and what the dust has been doing, and I'll tell you honestly whether a cleaning is worth it yet.

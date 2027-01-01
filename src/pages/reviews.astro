@@ -6,6 +6,7 @@ import GoogleBadge from '../components/GoogleBadge.astro';
 import ReviewCard from '../components/ReviewCard.astro';
 import { business } from '../data/site';
 import { allReviews } from '../data/reviews';
+import googleReviewsHtml from '../data/google-reviews-5star.html?raw';
 ---
 <Base
   page="reviews"
@@ -19,6 +20,10 @@ import { allReviews } from '../data/reviews';
       <a href={business.googleUrl} target="_blank" rel="noopener" class="btn btn--ghost-light">Write a Review</a>
     </HeroButtons>
   </PhotoHero>
+
+  <div class="sec white">
+    <Fragment set:html={googleReviewsHtml} />
+  </div>
 
   <section id="no-upsell" class="sec white">
     <div class="wrap-880">
